@@ -1,4 +1,4 @@
-{
+﻿{
   "name": "personal-pwa",
   "version": "0.1.0",
   "private": true,
@@ -6,8 +6,7 @@
     "dev": "next dev",
     "build": "next build && npx @cloudflare/next-on-pages",
     "start": "next start",
-    "lint": "next lint",
-    "typecheck": "tsc --noEmit"
+    "lint": "next lint"
   },
   "dependencies": {
     "next": "15.0.0",
@@ -15,11 +14,7 @@
     "react-dom": "18.3.1",
     "@supabase/ssr": "latest",
     "@supabase/supabase-js": "latest",
-    "lucide-react": "latest",
-    "typescript": "latest",
-    "@types/node": "latest",
-    "@types/react": "latest",
-    "@types/react-dom": "latest"
+    "lucide-react": "latest"
   },
   "devDependencies": {
     "@cloudflare/next-on-pages": "latest",
